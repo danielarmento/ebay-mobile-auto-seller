@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row g-4 align-items-stretch">
+  <div class="col-12 col-lg-7">
+    <div class="card shadow-sm h-100 border-0">
+      <div class="card-body p-4 p-lg-5">
+        <span class="badge text-bg-primary mb-3">Mobile friendly + eBay publish</span>
+        <h1 class="display-6 fw-bold">Build listings on your phone, then push them to eBay.</h1>
+        <p class="lead text-secondary">Create draft listings, connect your eBay seller account, and publish without leaving your dashboard.</p>
+        <div class="d-flex flex-column flex-sm-row gap-2 mt-4">
+          <a class="btn btn-primary btn-lg" href="{{ url_for('new_listing') }}">Create listing</a>
+          <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('listings') }}">View drafts</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-lg-5">
+    <div class="card shadow-sm h-100 border-0">
+      <div class="card-body p-4">
+        <h2 class="h5">Quick status</h2>
+        <div class="row row-cols-2 g-3 mt-1">
+          <div class="col">
+            <div class="metric-card rounded-4 p-3 bg-light border">
+              <div class="text-secondary small">Stored listings</div>
+              <div class="fs-2 fw-bold">{{ stats.count }}</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="metric-card rounded-4 p-3 bg-light border">
+              <div class="text-secondary small">Mode</div>
+              <div class="fs-5 fw-bold">Responsive</div>
+            </div>
+          </div>
+        </div>
+        <hr>
+        <ol class="small text-secondary ps-3 mb-0">
+          <li>Connect your eBay account.</li>
+          <li>Save a draft with at least one HTTPS image URL.</li>
+          <li>Tap Publish when it looks right.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+body {
+  min-height: 100vh;
+}
+
+.metric-card {
+  min-height: 96px;
+}
+
+textarea.form-control {
+  min-height: 120px;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+@media (max-width: 575.98px) {
+  .navbar .btn,
+  .navbar .nav-link {
+    width: 100%;
+    text-align: center;
+  }
+}
